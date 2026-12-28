@@ -4,7 +4,7 @@
 
 Can clustering help a bank read the financial health of the companies it lends to? I spent seven weeks testing that question on real, anonymized data.
 
-📘 **[Read the full report](internship-report.pdf)**
+
 
 ## The project
 
